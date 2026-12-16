@@ -1,0 +1,17 @@
+[package]
+name = "glom"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+description = "Dot-path access, assignment and deletion over JSON values shaped like glom."
+repository = "https://github.com/Bindles/glom"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/glom"
+readme = "README.md"
+keywords = ["rustports", "rust", "python"]
+categories = ["development-tools"]
+
+[dependencies]
+serde_json = { version = "1" }
+thiserror = { version = "2" }
